@@ -18,6 +18,7 @@
 - [阿里云](https://github.com/aliyun/alibaba-cloud-ops-mcp-server)
 - [Bilibili 热榜](https://github.com/xspadex/bilibili-mcp)
 - [LeetCode](https://github.com/jinzcdev/leetcode-mcp-server)
+- [通义万相 Wan 视频生成（Ace Data Cloud 社区实现，按量计费）](https://github.com/AceDataCloud/WanMCP)
 
 ## 其他资源
 
