@@ -18,6 +18,7 @@
 - [阿里云](https://github.com/aliyun/alibaba-cloud-ops-mcp-server)
 - [Bilibili 热榜](https://github.com/xspadex/bilibili-mcp)
 - [LeetCode](https://github.com/jinzcdev/leetcode-mcp-server)
+- [OneFeedAPI（小红书、抖音、微信公众号与视频号，按量计费）](https://onefeedapi.com/zh/mcp/)
 
 ## 其他资源
 
