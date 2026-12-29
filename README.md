@@ -19,6 +19,7 @@
 - [Bilibili 热榜](https://github.com/xspadex/bilibili-mcp)
 - [LeetCode](https://github.com/jinzcdev/leetcode-mcp-server)
 
+- [智选达人（ZXKOL）](https://zxkol.com/docs) — 官方 MCP 2.0 / REST API 网关，支持社媒达人发现、受众与互动分析、爆款/趋势追踪及评论洞察；MCP 端点：https://zxkol.com/api/mcp；REST API：https://zxkol.com/api/v1/zxkol
 ## 其他资源
 
 - [Model Context Protocol](https://modelcontextprotocol.io)
